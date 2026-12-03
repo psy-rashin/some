@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=description content="Online CBT-based counselling with Rashin, a counselling psychologist. Sessions in Malayalam or English."><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Rashin | Counselling Psychologist</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap">
@@ -54,7 +54,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 20px; counter-reset: none; }
 .steps li { background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 12px; padding: 20px; display: grid; gap: 8px; align-content: start; }
 .steps p { color: var(--muted); margin: 0; }
-@media (max-width: 760px) { .stack { display: grid; gap: 56px; }
+.stack { display: grid; gap: 56px; }
 
 .hero { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 40px; align-items: center; }
 .hero .lede { font-size: 1.15rem; color: var(--muted); margin-top: 18px; }
@@ -204,20 +204,24 @@ svg.art.float { float: right; width: 210px; margin: -6px 0 10px 24px; }
 }
 @media (prefers-reduced-motion: no-preference) { .page.on { animation: in .35s ease-out; } @keyframes in { from { opacity: .0; transform: translateY(6px); } to { opacity: 1; transform: none; } } }
 
-/* Home hero stage: headline, button and an illustrated stair scene */
+
+/* Home hero stage: full-bleed banner from the very top, header floats over it */
 :root { --deep: #21503a; --sun: #f4d35e; --sky: #cfe8d8; --mid: #a9d3b9; }
-.stage { position: relative; isolation: isolate; overflow: hidden; border-radius: 28px; background: var(--sky); text-align: center; padding: 56px 20px 0; }
-.stage::before, .stage::after { content: ""; position: absolute; z-index: -1; border-radius: 999px; background: #e2f3e9; }
-.stage::before { width: 120px; height: 36px; right: 6%; top: 34px; box-shadow: -26px 14px 0 -4px #e2f3e9; }
-.stage::after { width: 84px; height: 26px; left: 5%; top: 150px; box-shadow: 22px 10px 0 -3px #e2f3e9; }
-.stage .kicker { font-family: var(--font-display); font-weight: 500; font-size: clamp(1.1rem, 3.6vw, 1.4rem); color: #3b7a58; margin: 0 auto; }
-.stage .big { font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 7vw, 3.4rem); line-height: 1.1; letter-spacing: -.01em; color: var(--deep); margin: 12px auto 0; max-width: 16ch; text-wrap: balance; }
-.stage .stage-btn { display: inline-block; margin-top: 26px; background: var(--deep); color: #fff; text-decoration: none; font-weight: 700; font-size: .95rem; letter-spacing: .09em; text-transform: uppercase; padding: 17px 36px; border-radius: 999px; box-shadow: 0 10px 22px rgba(33,80,58,.25); transition: transform .15s ease, background .15s ease; }
+.stage { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; align-items: center; text-align: center;
+  min-height: clamp(580px, 90vh, 800px); background: linear-gradient(#cfe8d8 0%, #d8eddf 100%);
+  margin-left: calc(-1 * max(16px, env(safe-area-inset-left, 0px))); margin-right: calc(-1 * max(16px, env(safe-area-inset-right, 0px)));
+  padding: calc(120px + env(safe-area-inset-top, 0px)) 20px 0; }
+.stage[hidden] { display: none; }
+.stage .cloud { position: absolute; z-index: -1; border-radius: 999px; background: #e6f5ec; }
+.stage .c1 { width: 130px; height: 38px; right: 9%; top: 150px; box-shadow: -28px 16px 0 -4px #e6f5ec; }
+.stage .c2 { width: 90px; height: 28px; left: 10%; top: 230px; box-shadow: 24px 10px 0 -3px #e6f5ec; }
+.stage .c3 { width: 70px; height: 22px; left: 20%; top: 125px; box-shadow: 18px 8px 0 -3px #e6f5ec; opacity: .8; }
+.stage .kicker { font-family: var(--font-display); font-weight: 500; font-size: clamp(1.15rem, 3.2vw, 1.5rem); color: #3b7a58; margin: 0 auto; }
+.stage .big { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.1rem, 6.4vw, 3.8rem); line-height: 1.1; letter-spacing: -.01em; color: var(--deep); margin: 12px auto 0; max-width: 18ch; text-wrap: balance; }
+.stage .stage-btn { display: inline-block; margin-top: 28px; background: var(--deep); color: #fff; text-decoration: none; font-weight: 700; font-size: .95rem; letter-spacing: .09em; text-transform: uppercase; padding: 17px 38px; border-radius: 999px; box-shadow: 0 10px 22px rgba(33,80,58,.25); transition: transform .15s ease, background .15s ease; }
 .stage .stage-btn:hover { background: #17402d; transform: translateY(-2px); }
-.stage .scene-art { display: block; width: 100%; max-width: 640px; height: auto; margin: 18px auto 0; }
-.stage .base { position: absolute; left: 0; right: 0; bottom: 0; height: 36px; background: var(--mid); z-index: -1; }
+.stage .scene-art { display: block; width: calc(100% + 40px); margin-left: -20px; margin-right: -20px; height: clamp(240px, 36vw, 440px); margin-top: auto; flex: none; }
 .stage .m-wave { transform-origin: 247px 162px; }
-.stage .m-all { transform-box: fill-box; }
 @media (prefers-reduced-motion: no-preference) {
   .stage .m-wave { animation: wave 2.4s ease-in-out infinite; }
   .stage .twinkle { animation: twinkle 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
@@ -227,7 +231,37 @@ svg.art.float { float: right; width: 210px; margin: -6px 0 10px 24px; }
 @keyframes wave { 0%,100% { transform: rotate(0); } 50% { transform: rotate(-14deg); } }
 @keyframes twinkle { 0%,100% { opacity: .55; transform: scale(.85); } 50% { opacity: 1; transform: scale(1.1); } }
 @keyframes sway2 { from { transform: rotate(-2deg); } to { transform: rotate(2deg); } }
-@media (max-width: 760px) { .stage { padding-top: 48px; border-radius: 22px; } .stage .stage-btn { padding: 16px 30px; } }
+@media (max-width: 760px) { .stage { padding-top: calc(104px + env(safe-area-inset-top, 0px)); min-height: 600px; } .stage .stage-btn { padding: 16px 30px; } .stage .c1 { top: 96px; right: 4%; } .stage .c2 { top: 330px; } .stage .c3 { display: none; } }
+
+/* Header floats transparent over the hero on Home, turns solid after scrolling */
+body.is-home header.top { position: fixed; top: 0; left: 0; right: 0; margin: 0; background: transparent; border-bottom-color: transparent; transition: background .2s ease, border-color .2s ease; }
+body.is-home.scrolled header.top { background: var(--bg); border-bottom-color: var(--line); }
+body.is-home:not(.scrolled)::before { background: transparent; }
+
+/* Responsive refinements */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img,svg{max-width:100%}
+.stage{min-height:clamp(580px,90svh,800px)}
+@media (hover:none),(pointer:coarse){
+  .copy,.copy-link{min-height:44px;padding:8px 16px;display:inline-flex;align-items:center}
+  .profile-btn{padding:13px 22px;min-height:44px}
+  .brand{display:inline-flex;align-items:center;min-height:44px}
+  a,button{-webkit-tap-highlight-color:rgba(42,138,100,.15)}
+}
+@media (min-width:1400px){
+  .wrap{max-width:1200px}
+  body{font-size:18px}
+}
+@media (max-width:380px){
+  body{font-size:16px}
+  h1{font-size:1.8rem}
+  .stage .stage-btn{padding:15px 24px;font-size:.9rem}
+  .banner{letter-spacing:.04em}
+}
+@media (max-height:480px) and (orientation:landscape){
+  .stage{min-height:0;padding-bottom:0}
+  .stage .scene-art{height:200px}
+}
 </style>
 
 <header class="top">
@@ -247,46 +281,51 @@ svg.art.float { float: right; width: 210px; margin: -6px 0 10px 24px; }
 <a class="wa-bar" href="https://wa.me/918547168957?text=I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">Book on WhatsApp</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="sprig" viewBox="0 0 120 160"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M60 156C58 120 62 80 60 14"/><path d="M60 120C40 116 28 102 26 84C46 86 58 100 60 120Z"/><path d="M60 98C80 94 92 80 94 62C74 64 62 78 60 98Z"/><path d="M60 72C42 68 32 56 30 40C48 42 58 54 60 72Z"/><path d="M60 50C76 46 84 36 86 22C70 24 62 34 60 50Z"/></g></symbol></svg>
+
+<section class="stage" id="home-stage" aria-label="Welcome">
+  <span class="cloud c1"></span><span class="cloud c2"></span><span class="cloud c3"></span>
+  <p class="kicker">Begin when you&rsquo;re ready</p>
+  <p class="big">Counselling that listens first</p>
+  <a class="stage-btn" href="https://wa.me/918547168957?text=I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">Book a session</a>
+  <svg class="scene-art" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of a sprout mascot climbing a staircase between two arched buildings, with a flower and leafy plants">
+    <path d="M0 382Q300 362 600 374T1200 372V420H0Z" fill="#a9d3b9"/>
+    <rect x="250" y="270" width="90" height="120" fill="#9fcdb1"/>
+    <rect x="0" y="150" width="250" height="240" fill="#8fc4a5"/>
+    <path d="M70 392V300A40 40 0 0 1 150 300V392Z" fill="#6fae8c"/>
+    <rect x="940" y="140" width="260" height="250" fill="#8fc4a5"/>
+    <path d="M1040 272V222A30 30 0 0 1 1100 222V272Z" fill="#6fae8c"/>
+    <path transform="translate(1070 240) scale(1.7) translate(-360 -123)" d="M360 132C348 124 350 114 356 114C358 114 360 116 360 118C360 116 362 114 364 114C370 114 372 124 360 132Z" fill="#f4d35e"/>
+    <g transform="translate(995 142) scale(1.5) translate(-346 -68)"><g class="bush"><path d="M334 66C318 62 312 46 318 36C330 42 336 54 334 66Z" fill="#2f9b69"/><path d="M342 66C340 50 350 36 362 34C366 48 358 62 342 66Z" fill="#3fae7a"/><path d="M350 66C356 54 370 50 380 54C376 66 364 72 350 66Z" fill="#2f9b69"/></g></g>
+    <path d="M520 392V366H574V342H628V318H682V294H736V270H790V246H844V222H940V392Z" fill="#e4f3ea"/>
+    <path d="M574 366V392M628 342V392M682 318V392M736 294V392M790 270V392M844 246V392" stroke="#cfe8d8" stroke-width="3"/>
+    <path d="M520 366H574" stroke="#f6fcf8" stroke-width="4" stroke-linecap="round"/><path d="M574 342H628" stroke="#f6fcf8" stroke-width="4" stroke-linecap="round"/><path d="M628 318H682" stroke="#f6fcf8" stroke-width="4" stroke-linecap="round"/><path d="M682 294H736" stroke="#f6fcf8" stroke-width="4" stroke-linecap="round"/><path d="M736 270H790" stroke="#f6fcf8" stroke-width="4" stroke-linecap="round"/><path d="M790 246H844" stroke="#f6fcf8" stroke-width="4" stroke-linecap="round"/><path d="M844 222H898" stroke="#f6fcf8" stroke-width="4" stroke-linecap="round"/>
+    <g transform="translate(370 384) scale(2.1) translate(-346 -68)"><path d="M334 66C318 62 312 46 318 36C330 42 336 54 334 66Z" fill="#2f9b69"/><path d="M342 66C340 50 350 36 362 34C366 48 358 62 342 66Z" fill="#3fae7a"/><path d="M350 66C356 54 370 50 380 54C376 66 364 72 350 66Z" fill="#2f9b69"/></g>
+    <g transform="translate(470 384) scale(2.2) translate(-108 -246)">
+      <path d="M108 246V216" stroke="#2f9b69" stroke-width="3" stroke-linecap="round"/>
+      <path d="M108 238C98 238 92 230 92 224C102 224 108 230 108 238Z" fill="#3fae7a"/><path d="M108 232C118 232 124 224 124 218C114 218 108 224 108 232Z" fill="#2f9b69"/>
+      <g fill="#fff"><circle cx="108" cy="206" r="5.5"/><circle cx="115" cy="212" r="5.5"/><circle cx="101" cy="212" r="5.5"/><circle cx="108" cy="218" r="5"/></g><circle cx="108" cy="212" r="4.5" fill="#f4d35e"/>
+    </g>
+    <path class="twinkle" d="M720 150l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="#f4d35e"/>
+    <path class="twinkle t2" d="M540 190l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="#f4d35e"/>
+    <ellipse cx="655" cy="320" rx="30" ry="4" fill="#bcd9c8"/>
+    <g transform="translate(655 318) scale(.56) translate(-200 -238)">
+      <path d="M200 56V72" stroke="#1f2d28" stroke-width="5" stroke-linecap="round"/>
+      <path d="M200 58C190 42 172 44 168 52C176 64 192 64 200 58Z" fill="#3fae7a"/>
+      <path d="M202 58C212 46 228 46 234 52C226 64 210 64 202 58Z" fill="#3fae7a"/>
+      <path d="M200 72C165 72 150 132 150 176C150 206 170 220 200 220C230 220 250 206 250 176C250 132 235 72 200 72Z" fill="#fff" stroke="#21503a" stroke-width="5"/>
+      <path d="M180 126q8-8 16 0M206 126q8-8 16 0M186 141q14 12 28 0" fill="none" stroke="#1f2d28" stroke-width="5" stroke-linecap="round"/>
+      <path d="M153 162C140 172 138 192 146 204" fill="none" stroke="#1f2d28" stroke-width="5" stroke-linecap="round"/>
+      <g class="m-wave"><path d="M247 162C268 162 278 142 272 120" fill="none" stroke="#1f2d28" stroke-width="5" stroke-linecap="round"/><circle cx="272" cy="114" r="7" fill="#fff" stroke="#1f2d28" stroke-width="5"/></g>
+      <path d="M188 220V238M212 220V238" stroke="#1f2d28" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </svg>
+</section>
+
 <main class="wrap">
 
 <!-- HOME -->
 <section class="page" id="pg-home">
   <div class="stack">
-    <div class="stage">
-      <div class="base"></div>
-      <p class="kicker">Begin when you&rsquo;re ready</p>
-      <p class="big">Counselling that listens first</p>
-      <a class="stage-btn" href="https://wa.me/918547168957?text=I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">Book a session</a>
-      <svg class="scene-art" viewBox="0 0 400 270" role="img" aria-label="Illustration of a sprout mascot climbing a staircase between two arched buildings, with a flower and a leafy plant">
-        <path d="M0 250Q120 236 200 245T400 247V270H0Z" fill="#a9d3b9"/>
-        <rect x="0" y="104" width="96" height="150" fill="#8fc4a5"/>
-        <path d="M24 252V196A24 24 0 0 1 72 196V252Z" fill="#6fae8c"/>
-        <rect x="310" y="64" width="90" height="190" fill="#8fc4a5"/>
-        <path d="M343 142V112A17 17 0 0 1 377 112V142Z" fill="#6fae8c"/>
-        <path d="M360 132C348 124 350 114 356 114C358 114 360 116 360 118C360 116 362 114 364 114C370 114 372 124 360 132Z" fill="#f4d35e"/>
-        <g class="bush"><path d="M334 66C318 62 312 46 318 36C330 42 336 54 334 66Z" fill="#2f9b69"/><path d="M342 66C340 50 350 36 362 34C366 48 358 62 342 66Z" fill="#3fae7a"/><path d="M350 66C356 54 370 50 380 54C376 66 364 72 350 66Z" fill="#2f9b69"/></g>
-        <path d="M130 252V235H160V220H190V205H220V190H250V175H280V160H310V252Z" fill="#e4f3ea"/>
-        <path d="M160 235V252M190 220V252M220 205V252M250 190V252M280 175V252" stroke="#cfe8d8" stroke-width="2"/>
-        <path d="M130 235H160" stroke="#f6fcf8" stroke-width="3" stroke-linecap="round"/><path d="M160 220H190" stroke="#f6fcf8" stroke-width="3" stroke-linecap="round"/><path d="M190 205H220" stroke="#f6fcf8" stroke-width="3" stroke-linecap="round"/><path d="M220 190H250" stroke="#f6fcf8" stroke-width="3" stroke-linecap="round"/><path d="M250 175H280" stroke="#f6fcf8" stroke-width="3" stroke-linecap="round"/><path d="M280 160H310" stroke="#f6fcf8" stroke-width="3" stroke-linecap="round"/>
-        <path d="M108 246V216" stroke="#2f9b69" stroke-width="3" stroke-linecap="round"/>
-        <path d="M108 238C98 238 92 230 92 224C102 224 108 230 108 238Z" fill="#3fae7a"/><path d="M108 232C118 232 124 224 124 218C114 218 108 224 108 232Z" fill="#2f9b69"/>
-        <g fill="#fff"><circle cx="108" cy="206" r="5.5"/><circle cx="115" cy="212" r="5.5"/><circle cx="101" cy="212" r="5.5"/><circle cx="104" cy="219" r="0"/><circle cx="108" cy="218" r="5"/></g><circle cx="108" cy="212" r="4.5" fill="#f4d35e"/>
-        <path class="twinkle" d="M262 108l3.5 9.5 9.5 3.5-9.5 3.5-3.5 9.5-3.5-9.5-9.5-3.5 9.5-3.5z" fill="#f4d35e"/>
-        <path class="twinkle t2" d="M180 96l2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z" fill="#f4d35e"/>
-        <ellipse cx="235" cy="191" rx="16" ry="2.5" fill="#bcd9c8"/>
-        <g transform="translate(235 190) scale(.34) translate(-200 -238)">
-          <path d="M200 56V72" stroke="#1f2d28" stroke-width="5" stroke-linecap="round"/>
-          <path d="M200 58C190 42 172 44 168 52C176 64 192 64 200 58Z" fill="#3fae7a"/>
-          <path d="M202 58C212 46 228 46 234 52C226 64 210 64 202 58Z" fill="#3fae7a"/>
-          <path d="M200 72C165 72 150 132 150 176C150 206 170 220 200 220C230 220 250 206 250 176C250 132 235 72 200 72Z" fill="#fff" stroke="#21503a" stroke-width="5"/>
-          <path d="M180 126q8-8 16 0M206 126q8-8 16 0M186 141q14 12 28 0" fill="none" stroke="#1f2d28" stroke-width="5" stroke-linecap="round"/>
-          
-          <path d="M153 162C140 172 138 192 146 204" fill="none" stroke="#1f2d28" stroke-width="5" stroke-linecap="round"/>
-          <g class="m-wave"><path d="M247 162C268 162 278 142 272 120" fill="none" stroke="#1f2d28" stroke-width="5" stroke-linecap="round"/><circle cx="272" cy="114" r="7" fill="#fff" stroke="#1f2d28" stroke-width="5"/></g>
-          <path d="M188 220V238M212 220V238" stroke="#1f2d28" stroke-width="5" stroke-linecap="round"/>
-        </g>
-      </svg>
-    </div>
     <div class="hero">
       <div>
         <span class="banner">Now offering online counselling</span>
@@ -473,9 +512,14 @@ svg.art.float { float: right; width: 210px; margin: -6px 0 10px 24px; }
     document.querySelectorAll("nav a").forEach(function (a) {
       if (a.dataset.p === h) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
+    var st = document.getElementById("home-stage");
+    if (st) st.hidden = h !== "home";
+    document.body.classList.toggle("is-home", h === "home");
     window.scrollTo(0, 0);
-    setTimeout(function () { window.scrollTo(0, 0); }, 0);
+    setTimeout(function () { window.scrollTo(0, 0); onScroll(); }, 0);
   }
+  function onScroll() { document.body.classList.toggle("scrolled", (window.scrollY || 0) > 8); }
+  window.addEventListener("scroll", onScroll, { passive: true });
   window.addEventListener("hashchange", function () { route(); });
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest('a[href^="#"]');
